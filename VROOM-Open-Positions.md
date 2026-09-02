@@ -8,7 +8,7 @@ As an Advanced Autonomous Systems Engineer, you will:
 - **Test in Simulation & Reality**: Validate code in the Gazebo Simulator using ROS2 before deploying it to the VROOM real-world vehicle.
 - **Work with Cutting-Edge Tech**: Handle neural networks, localization, depth cameras and other sensors.
 - **Build Server Infrastructure**: Optimize the back-end infrastructure for real-time data exchange across smart city systems.
-- **Design & Integrate Hardware**: Create custom mechanical parts, integrate sensors, power converters, and controllers.
+- **Design & Print Hardware Parts**: Create custom mechanical parts using Solidworks and 3D printing to enhance vehicle performance.
 - **Integrate Hardware Components**: Work hands-on with sensors, power converters, and controllers to enhance vehicle performance.
 - **Collaborate & Document**: Work closely with the full-stack team, write technical reports, and contribute to open-ended challenges.
 
